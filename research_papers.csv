@@ -1,0 +1,2 @@
+schemaVersion,recordType,content.title,content.paper_url,content.github_url,content.github_stars,content.published_date
+1.0,RESEARCH_PAPER,Attention Is All You Need,https://arxiv.org/abs/1706.03762,https://github.com/tensorflow/tensor2tensor,,2017-06-12T00:00:00+00:00

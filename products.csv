@@ -1,0 +1,3 @@
+schemaVersion,recordType,source.name,source.url,content.startupName,content.pricingModel,collectedAt
+1.0,PRODUCT,OpenAI,https://openai.com/,OpenAI,PAID,2026-08-17T13:03:06.582677+00:00
+1.0,PRODUCT,Anthropic,https://www.anthropic.com/,Anthropic,PAID,2026-08-17T13:03:06.582677+00:00
